@@ -10,14 +10,16 @@ From the repository root, run the following command with Python 3:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/`. The page is intentionally empty at this stage. Use the browser’s Network and Console panels to check that the stylesheet and script load without errors. Stop the server with Ctrl+C.
+Open `http://127.0.0.1:8000/`. The home section shows the fullscreen cast background and a circular mouse cursor over the artwork. The top navigation links to four empty sections for future content. Stop the server with Ctrl+C.
+
+Check that the navigation works with a keyboard and that the cursor returns to normal when it leaves the artwork. The background stays fixed while scrolling on desktop when reduced motion is off. The print stylesheet keeps the title, introduction, and credit on a light background.
 
 ## Project files
 
 - `index.html` is the entry point.
 - `css/style.css` holds site styles.
 - `js/script.js` holds client-side behavior.
-- `assets/images/` holds image files as they are added.
+- `assets/images/` holds the fullscreen background, a still from the *Rick and Morty* episode “Total Rickall.” [Image source](https://github.com/BrettCrafton/Rick-and-Morty-Parasite-Detector/blob/HEAD/css/total-rickall.png)
 - `AGENTS.md` contains development guidelines.
 
 ## Deployment on Ubuntu with Nginx

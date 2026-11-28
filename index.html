@@ -3,11 +3,55 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Rick and Morty Fan Site</title>
+    <title>Rick &amp; Morty Fan Site</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <main></main>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="wordmark" href="#home">
+          <span class="portal-icon" aria-hidden="true"></span>
+          Rick <span class="wordmark-accent">&amp;</span> Morty
+        </a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#home" aria-current="location">Home</a></li>
+            <li><a href="#about">About the Show</a></li>
+            <li><a href="#characters">Favorite Characters</a></li>
+            <li><a href="#moments">Funniest Moments</a></li>
+            <li><a href="#merch">Merch Store</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="home-title" data-selection-field tabindex="-1">
+        <div class="hero-art" role="img" aria-label="Rick, Morty, and dozens of characters crowd the Smith family’s living room">
+          <span class="selection-ring" aria-hidden="true"></span>
+        </div>
+        <div class="hero-layout">
+          <header class="hero-copy">
+            <h1 id="home-title">Rick <span>&amp;</span><br>Morty</h1>
+            <p>An unofficial fan site for the show, its characters, and the chaos they get into.</p>
+          </header>
+          <aside class="art-credit" aria-label="Background image credit">
+            <p>“Total Rickall”</p>
+            <small>Season 2, Episode 4</small>
+          </aside>
+        </div>
+        <footer class="site-footer">
+          <small>Rick and Morty artwork &copy; its respective rights holders.</small>
+        </footer>
+      </section>
+
+      <section class="blank-page" id="about" aria-label="About the Show" tabindex="-1"></section>
+      <section class="blank-page" id="characters" aria-label="Favorite Characters" tabindex="-1"></section>
+      <section class="blank-page" id="moments" aria-label="Funniest Moments" tabindex="-1"></section>
+      <section class="blank-page" id="merch" aria-label="Merch Store" tabindex="-1"></section>
+    </main>
   </body>
 </html>
