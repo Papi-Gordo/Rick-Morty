@@ -19,7 +19,7 @@ Check that the navigation works with a keyboard and that the cursor returns to n
 - `index.html` is the entry point.
 - `css/style.css` holds site styles.
 - `js/script.js` holds client-side behavior.
-- `assets/images/` holds the fullscreen background, a still from the *Rick and Morty* episode “Total Rickall.” [Image source](https://github.com/BrettCrafton/Rick-and-Morty-Parasite-Detector/blob/HEAD/css/total-rickall.png)
+- `assets/images/` holds the wide and mobile versions of the fullscreen background from the *Rick and Morty* episode “Total Rickall.” Portrait screens up to `56rem` wide use the mobile crop. [Image source](https://github.com/BrettCrafton/Rick-and-Morty-Parasite-Detector/blob/HEAD/css/total-rickall.png)
 - `AGENTS.md` contains development guidelines.
 
 ## Deployment on Ubuntu with Nginx

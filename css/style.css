@@ -138,6 +138,7 @@ a:focus-visible {
 }
 
 .hero-art {
+  --hero-image: url("../assets/images/total-rickall.webp");
   position: absolute;
   z-index: -1;
   inset: 0;
@@ -146,9 +147,16 @@ a:focus-visible {
   background-image:
     linear-gradient(0deg, #080e0ced 0%, #080e0c20 55%, transparent 75%),
     linear-gradient(90deg, #080e0c9e, transparent 58%),
-    url("../assets/images/total-rickall.webp");
+    var(--hero-image);
   background-position: center;
   background-size: cover;
+}
+
+@media (max-width: 56rem) and (orientation: portrait) {
+  .hero-art {
+    --hero-image: url("../assets/images/total-rickall-mobile.webp");
+    background-position: center, center, 20% center;
+  }
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
