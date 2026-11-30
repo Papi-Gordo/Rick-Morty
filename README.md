@@ -35,3 +35,9 @@ The fictional catalog lives in the `merch` section of `index.html`. Its product 
 Copy `index.html`, `css/`, `js/`, and any site assets into the site’s Nginx document root, preserving their directory structure. Give Nginx read access to the deployed files and keep Git metadata and development documentation outside the public directory. Configure `index.html` as the directory index, then check that the page and its assets load at the deployed URL.
 
 Use relative URLs for site assets, such as `css/style.css` in `index.html` and `../assets/images/filename.webp` in stylesheets. Relative URLs let the site load from a domain root or a subdirectory.
+
+## AI-assisted deployment experiment
+
+We’re using Codex to test how much of the deployment workflow it can handle from a GitHub checkout. Codex reviewed the static site, staged the HTML, CSS, JavaScript, and images for `/rick-and-morty/`, and verified over local HTTP that all 23 staged files loaded.
+
+The site is staged. Publishing it to Nginx and verifying the live URL are the next steps in the experiment.
