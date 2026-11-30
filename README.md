@@ -1,6 +1,6 @@
 # Rick-Morty
 
-A Rick and Morty fan site in early development. It uses HTML5, CSS3, and vanilla JavaScript.
+A Rick and Morty fan site in mid development. It uses HTML5, CSS3, and vanilla JavaScript.
 
 ## Local development
 
